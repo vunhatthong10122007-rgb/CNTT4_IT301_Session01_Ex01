@@ -1,7 +1,7 @@
 # Phân tích lỗi: tra cứu đơn hàng theo mã
 
 ## 1. Các giá trị của i với danh sách 4 đơn; đơn không bao giờ được xét
-len(orders) = 4, nên len(orders) - 1 = 3 điều kiện i < 3 chỉ cho phép i nhận các giá trị 0, 1, 2 đến giá trị i = 3 thì đơn đó sex không được xét tới
+len(orders) = 4, nên len(orders) - 1 = 3 điều kiện i < 3 chỉ cho phép i nhận các giá trị 0, 1, 2 đến giá trị i = 3 thì đơn đó sẽ không được xét tới
 
 ## 2. Bảng chạy tay lần tra DH0903
 
